@@ -1,9 +1,10 @@
-# cat-sofa-innocent
+# Cat who definitely didn't touch the sofa
 
-沙发上无辜的猫图 · bounty · makefun（临时仓库）
+![make.fun](https://make.fun/badge/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a.svg)
+![rank](https://make.fun/badge/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a/cheeky-baby/cat-sofa-innocent/rank.svg)
+![reward](https://make.fun/badge/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a/cheeky-baby/cat-sofa-innocent/reward.svg)
 
-![沙发上的无辜猫](https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=900)
+[Bounty](https://make.fun/bounty/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a)
 
-猫图网站：https://cataas.com/cat
-
-临时 README，后续再补充。
+`main.ts` writes the embedded one image to `/output/entry.png`: an innocent cat beside the sofa it never touched.
+AI assistance disclosure: built with AI assistance, human-directed. MIT license.
